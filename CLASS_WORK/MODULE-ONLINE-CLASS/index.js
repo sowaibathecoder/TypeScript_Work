@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var student_1 = require("./student");
+var allStudentsData = (0, student_1.getAllStudent)();
+// console.log("All Students", allStudentsData);
+var onsiteStudentsData = (0, student_1.getOnsiteStudents)();
+// console.log("Onsite Students:", onsiteStudentsData); 
+var oneStudent = (0, student_1.getStudent)(228372);
+// console.log("Your Result:", oneStudent);
+var result = (0, student_1.isStudentOnsite)(490877);
+console.log("Your Result:", result);
